@@ -1,0 +1,3 @@
+# Librerías de terceros y scripts de documentación: no cuentan en el lenguaje del repo
+public/vendor/** linguist-vendored
+docs/** linguist-documentation
