@@ -1,0 +1,8 @@
+node_modules
+.git
+.env
+PLAN.md
+data/estado.json
+data/backups
+docs/capturas
+ux-caso
